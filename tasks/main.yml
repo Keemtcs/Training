@@ -1,0 +1,8 @@
+---
+- name: ping hosts
+  ansible.builtin.ping:
+- name: copy files
+  ansible.builtin.copy:
+   src: sample.txt
+   dest: /tmp/sample.txt
+  
